@@ -36,10 +36,10 @@
 Name:		trinity-%{tde_pkg}
 Epoch:		%{tde_epoch}
 Version:	0.7
-Release:	%{?tde_version}_%{?!preversion:1}%{?preversion:0_%{preversion}}%{?dist}
+Release:	%{?tde_version}_%{?!preversion:2}%{?preversion:0_%{preversion}}%{?dist}
 Summary:	TDE Palm Pilot hot-sync tool
 Group:		Applications/Utilities
-URL:		http://www.trinitydesktop.org
+URL:		https://www.trinitydesktop.org/
 
 %if 0%{?suse_version}
 License:	GPL-2.0+
